@@ -2,6 +2,7 @@ PyVOLCANS can also be used to investigate sets of analogue volcanoes that have b
 
 For example, if we choose Volcán de Fuego (Guatemala) and the following a priori analogues (please see Figure 6 in Tierz et al., 2019): Villarrica, Llaima (Chile), Pacaya (Guatemala), Reventador, Tungurahua (Ecuador).
 
+```
 $ pyvolcans Fuego --apriori Villarrica Llaima Pacaya Reventador Tungurahua
 
 Top 10 analogue volcanoes for Fuego, Guatemala (342090):
@@ -17,7 +18,6 @@ Top 10 analogue volcanoes for Fuego, Guatemala (342090):
    Acatenango         Guatemala          342080       0.949274
    Shishaldin     United States          311360       0.948061
 
-
 According to PyVOLCANS, the following percentage of volcanoes in the GVP database
 are better analogues to Fuego than the 'a priori' analogues reported below:
 
@@ -30,6 +30,8 @@ Pacaya (342110): 8%
 Reventador (352010): 7%
 
 Tungurahua (352080): 7%
+```
+
 Please note that: (1) the percentages are calculated to the closest unit percentage, and (2) given the total number of Holocene volcanoes in the GVP database v.4.6.7 used by PyVOLCANS (N = 1439), 1% corresponds to 14 volcanoes, approximately.
 
 It is also critical to be aware that any value of total analogy calculated by PyVOLCANS, and therefore any percentage of 'better analogues', is not only dependent on the choice of target volcano and a priori analogues, but also, importantly, on the specific choice of weighting scheme used for each run of PyVOLCANS. Different weighting schemes may lead to different sets of top analogue volcanoes as well as to different percentages of 'better analogues' for any pair of target volcano-a priori analogue.
