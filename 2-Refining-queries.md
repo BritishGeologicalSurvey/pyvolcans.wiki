@@ -21,11 +21,14 @@ Top 10 analogue volcanoes for Hekla, Iceland (372070):
         Agua de Pau       Portugal          382090       0.921154
 ```
 
-NB. You can also use fractions to define the weighting scheme. For instance, the last command above is equivalent to: $ pyvolcans Hekla -Sz 1/2 -St 1/2
+NB. You can also use fractions to define the weighting scheme. For instance, the last command above is equivalent to:
+```
+$ pyvolcans Hekla -Sz 1/2 -St 1/2
+```
 
 ### Number of results
 
-Use the optional flag --count to change the number of top analogue volcanoes:
+Use the optional flag `--count` to change the number of top analogue volcanoes:
 
 ```
 $ pyvolcans Hekla --count 5
@@ -41,7 +44,7 @@ Top 5 analogue volcanoes for Hekla, Iceland (372070):
 
 ### Verbose output
 
-Use the optional flag --verbose to print the weighting scheme on-screen, and also to obtain the single-criterion analogy values, in addition to the total analogy values that PyVOLCANS outputs by default:
+Use the optional flag `--verbose` to print the weighting scheme on-screen, and also to obtain the single-criterion analogy values, in addition to the total analogy values that PyVOLCANS outputs by default:
 
 ```
 $ pyvolcans Hekla --verbose
@@ -69,7 +72,7 @@ For example, typing:
 
 `$ pyvolcans Hekla --write_csv`
 
-generates the same standard PyVOLCANS output as $ pyvolcans Hekla, but, in addition, it saves a file named:
+generates the same standard PyVOLCANS output as `$ pyvolcans Hekla`, but, in addition, it saves a file named:
 
 `Hekla_top10analogues_Ts0200G0200M0200Sz0200St0200.csv`
 
