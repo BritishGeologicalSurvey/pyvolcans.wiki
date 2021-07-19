@@ -104,3 +104,14 @@ Fremrinamar,Iceland,373070,0.90507
 Ecuador,Ecuador,353011,0.90161
 Marion Island,South Africa,234070,0.89296
 ```
+
+
+### Plotting Analogy Scores
+
+From release v1.1.0 onwards, users can also visualise: (1) the single-criterion and total (multi-criteria) analogy values between the target volcano and any a priori analogue volcano selected by the user, and (2) the percentage of better analogues (than each of the a priori analogues) available in the whole GVP database, for the specific target volcano chosen.
+
+These results are provided as bar plots when the user selects the optional flag --plot_apriori (or -pa):
+
+`$ pyvolcans Fuego --apriori Villarrica Llaima Pacaya Reventador Tungurahua --plot_apriori`
+
+If the user wants to save the generated figures (.png format, 600 dpi resolution), the optional flag `--save_figures` (or `-S`) should be selected, together with the `--plot_apriori` (or `-pa`) flag.
