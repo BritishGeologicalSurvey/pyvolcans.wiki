@@ -14,7 +14,7 @@ Volcanoes Of The World database (v. 4.6.7), based on the VOLCANS (VOLCano
 ANalogues Search) method presented by Tierz, Loughlin and Calder (2019):
 [https://doi.org/10.1007/s00445-019-1336-3](https://doi.org/10.1007/s00445-019-1336-3).
 
-The main goal of PyVOLCANS is to help alleviate data-scarcity issues and contribute to
+The main goal of PyVOLCANS is to help alleviate data-scarcity issues in volcanology, and contribute to
 developments in a range of topics, including (but not limited to): quantitative volcanic
 hazard assessment at local to global scales, investigation of magmatic and volcanic processes,
 and even teaching and scientific outreach. We hope that future users of PyVOLCANS will include
