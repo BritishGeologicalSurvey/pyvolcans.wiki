@@ -1,8 +1,8 @@
 ### Modifying the weighting scheme and number of top analogue volcanoes
 
-Use the optional flags -Ts, -G, -M, -Sz, -St to customise the weights that PyVOLCANS assigns to each of the volcanological criteria: tectonic setting, rock geochemistry, volcano morphology, eruption size (Volcanic Explosivity Index, VEI, Newhall and Self, 1982), and eruption style, respectively (abbreviations are as in Tierz et al., 2019, Equation 1).
+Use the optional flags -Ts, -G, -M, -Sz, -St to customise the weights that PyVOLCANS assigns to each of the volcanological criteria: tectonic setting, rock geochemistry, volcano morphology, eruption size (Volcanic Explosivity Index, VEI, [Newhall and Self, 1982](https://doi.org/10.1029/JC087iC02p01231)), and eruption style, respectively (abbreviations are as in [Tierz et al., 2019](https://doi.org/10.1007/s00445-019-1336-3), Equation 1).
 
-For example, call PyVOLCANS using an equal-weight scheme between eruption size and eruption style, setting the other volcanological criteria to 0 (Scheme B in Tierz et al., 2019):
+For example, call PyVOLCANS using an equal-weight scheme between eruption size and eruption style, setting the other volcanological criteria to 0 (Scheme B in [Tierz et al., 2019](https://doi.org/10.1007/s00445-019-1336-3)):
 
 ```
 $ pyvolcans Hekla -Sz 0.5 -St 0.5
@@ -21,7 +21,7 @@ Top 10 analogue volcanoes for Hekla, Iceland (372070):
         Agua de Pau       Portugal          382090       0.921154
 ```
 
-NB. You can also use fractions to define the weighting scheme. For instance, the last command above is equivalent to: $ pyvolcans Hekla -Sz 1/2 -St 1/2
+NB. You can also use fractions to define the weighting scheme. For instance, the last command above is equivalent to: `$ pyvolcans Hekla -Sz 1/2 -St 1/2`
 
 ### Number of top analogues
 
@@ -80,7 +80,7 @@ The filename is a unique identifier of the three main parameters that are used b
 (1) target volcano (`Hekla`);
 (2) weighting scheme (`Ts0200G0200M0200Sz0200St0200`)
 (3) number of top analogue volcanoes (`top10analogues`)
-The weight selected for each volcanological criterion is indicated by the abbreviation of the criterion (see above and in Equation 1 of Tierz et al., 2019), followed by a four-digits number, where the first number indicates the units value (either 0 or 1), and the following three numbers indicate the decimals of the weight value. Thus, the following examples apply:
+The weight selected for each volcanological criterion is indicated by the abbreviation of the criterion (see above and in Equation 1 of [Tierz et al., 2019](https://doi.org/10.1007/s00445-019-1336-3)), followed by a four-digits number, where the first number indicates the units value (either 0 or 1), and the following three numbers indicate the decimals of the weight value. Thus, the following examples apply:
 
 0200 denotes 0.200, 0850 denotes 0.850, 0125 denotes 0.125, 1000 denotes 1.000, etc.
 
