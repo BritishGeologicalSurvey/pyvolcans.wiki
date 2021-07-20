@@ -1,8 +1,8 @@
 ### Investigating _a priori_ analogue volcanoes
 
-PyVOLCANS can also be used to investigate sets of analogue volcanoes that have been derived using other approaches different from PyVOLCANS, e.g. analogue volcanoes based on expert knowledge. Such analogue volcanoes might be called 'a priori analogues' (Tierz et al., 2019). PyVOLCANS offers the user the possibility of checking for the proportion (or percentage) of Holocene volcanoes in the GVP database that are 'better analogues' (i.e. have a higher value of total analogy with the target volcano), compared to each of the a priori analogues provided by the user.
+PyVOLCANS can also be used to investigate sets of analogue volcanoes that have been derived using other approaches different from PyVOLCANS, e.g. analogue volcanoes based on expert knowledge. Such analogue volcanoes might be called 'a priori analogues' ([Tierz et al., 2019](https://doi.org/10.1007/s00445-019-1336-3)). PyVOLCANS offers the user the possibility of checking for the proportion (or percentage) of Holocene volcanoes in the GVP database that are 'better analogues' (i.e. have a higher value of total analogy with the target volcano), compared to each of the a priori analogues provided by the user.
 
-For example, if we choose Volcán de Fuego (Guatemala) and the following a priori analogues (please see Figure 6 in Tierz et al., 2019): Villarrica, Llaima (Chile), Pacaya (Guatemala), Reventador, Tungurahua (Ecuador), the results are the following:
+For example, if we choose Volcán de Fuego (Guatemala) and the following a priori analogues (please see Figure 6 in [Tierz et al., 2019](https://doi.org/10.1007/s00445-019-1336-3)): Villarrica, Llaima (Chile), Pacaya (Guatemala), Reventador, Tungurahua (Ecuador), the results are the following:
 
 ```
 $ pyvolcans Fuego --apriori Villarrica Llaima Pacaya Reventador Tungurahua
@@ -42,7 +42,7 @@ Please note that: (1) the percentages are calculated to the closest unit percent
 
 It is also critical to be aware that any value of total analogy calculated by PyVOLCANS, and therefore any percentage of 'better analogues', is not only dependent on the choice of target volcano and a priori analogues, but also, importantly, on the specific choice of weighting scheme used for each run of PyVOLCANS. Different weighting schemes may lead to different sets of top analogue volcanoes as well as to different percentages of 'better analogues' for any pair of target volcano-a priori analogue.
 
-Hence, using the equal-weight scheme for eruption size and style mentioned above (scheme B in Tierz et al., 2019) does modify the PyVOLCANS results in the example for Volcán de Fuego:
+Hence, using the equal-weight scheme for eruption size and style mentioned above (scheme B in [Tierz et al., 2019](https://doi.org/10.1007/s00445-019-1336-3)) does modify the PyVOLCANS results in the example for Volcán de Fuego:
 
 ```
 $ pyvolcans Fuego -Sz 1/2 -St 1/2 --apriori Villarrica Llaima Pacaya Reventador Tungurahua
