@@ -1,17 +1,17 @@
 Welcome to the PyVOLCANS wiki!
 
-Here you can find more details about PyVOLCANS, including background information, statement of need and advanced analogue searches (queries) that can be performed with the program. Please see wiki links for more details.
+Here you can find more details about PyVOLCANS, including background information, statement of need and advanced analogue searches that can be performed with the program. Please see the wiki links for more details.
 
 Please feel also free to contribute to the code, report any bugs or problems you encounter and/or seek support on the use and development of PyVOLCANS through the [Issues tab](https://github.com/BritishGeologicalSurvey/pyvolcans/issues) of the repository, or through our GitHub profiles: [@PTierz](https://github.com/PTierz), [@mobiuscreek](https://github.com/mobiuscreek), [@volcan01010](https://github.com/volcan01010).
 
-Many thanks and happy analogue volcanoes searching!
+Many thanks for your interest and happy analogue volcanoes searching!
 
 ### Background
 
 PyVOLCANS is an open-access Python tool that generates data-driven sets of analogue
 volcanoes for any Holocene volcano listed in the Global Volcanism Program (GVP)
-Volcanoes Of The World database (v. 4.6.7), based on the VOLCANS (VOLCano
-ANalogues Search) method presented by [Tierz, Loughlin and Calder (2019)](https://doi.org/10.1007/s00445-019-1336-3).
+[Volcanoes Of The World database](https://volcano.si.edu/list_volcano_holocene.cfm) (v. 4.6.7),
+based on the VOLCANS (VOLCano ANalogues Search) method presented by [Tierz, Loughlin and Calder (2019)](https://doi.org/10.1007/s00445-019-1336-3).
 
 The main goal of PyVOLCANS is to help alleviate data-scarcity issues in volcanology, and contribute to
 developments in a range of topics, including (but not limited to): quantitative volcanic
@@ -24,7 +24,7 @@ The VOLCANS method uses five volcanological criteria (tectonic setting, rock geo
 volcano morphology, eruption size and eruption style), and a structured combination of them,
 to quantify overall multi-criteria (or total) volcano analogy among any two volcanoes in the
 GVP database. The data used by the method are extracted from the GVP database as well as from
-a merged database of volcano morphology (after Pike and Clow, 1981; Grosse et al., 2014).
+a merged database of volcano morphology (after [Pike and Clow, 1981](https://www.researchgate.net/publication/259487495_Revised_classification_of_terrestrial_volcanoes_and_catalog_of_topographic_dimensions_with_new_results_on_edifice_volume); [Grosse et al., 2014](https://doi.org/10.1007/s00445-013-0784-4)).
 
 PyVOLCANS provides its user with full flexibility to identify customised sets
 of analogue volcanoes, by exploring three main variables:
@@ -47,8 +47,9 @@ more details on the VOLCANS method.
 ### Analogy matrices
 
 In the original VOLCANS paper, the analogy matrices were calculated in Matlab.
-Please note that these matrices are based on data contained in the Volcanoes
-of the World database (GVP) v. 4.6.7 (Tierz et al., 2019).
+Please note that these matrices are based on data contained in the [Volcanoes
+of the World database](https://volcano.si.edu/list_volcano_holocene.cfm) (GVP)
+v. 4.6.7 ([Tierz et al., 2019](https://doi.org/10.1007/s00445-019-1336-3)).
 
 The initial releases of PyVOLCANS make use these pre-calculated analogy
 matrices. This was the quickest way of making VOLCANS results available
