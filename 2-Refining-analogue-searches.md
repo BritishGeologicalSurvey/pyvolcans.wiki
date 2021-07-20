@@ -69,7 +69,7 @@ For example, typing:
 
 `$ pyvolcans Hekla --write_csv`
 
-generates the same standard PyVOLCANS output as $ pyvolcans Hekla, but, in addition, it saves a file named:
+generates the same standard PyVOLCANS output as `$ pyvolcans Hekla`, but, in addition, it saves a file named:
 
 `Hekla_top10analogues_Ts0200G0200M0200Sz0200St0200.csv`
 
