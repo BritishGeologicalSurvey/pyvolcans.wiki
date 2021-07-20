@@ -20,4 +20,4 @@ Top 10 analogue volcanoes for Hekla, Iceland (372070):
 ```
 
 NB. The default weighting scheme used by PyVOLCANS is an equal-weight of all
-    volcanological criteria (Scheme A in Tierz et al., 2019).
+    volcanological criteria (Scheme A in [Tierz et al., 2019](https://doi.org/10.1007/s00445-019-1336-3)).
