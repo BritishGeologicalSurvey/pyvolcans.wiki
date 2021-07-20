@@ -11,8 +11,7 @@ Many thanks and happy analogue volcanoes searching!
 PyVOLCANS is an open-access Python tool that generates data-driven sets of analogue
 volcanoes for any Holocene volcano listed in the Global Volcanism Program (GVP)
 Volcanoes Of The World database (v. 4.6.7), based on the VOLCANS (VOLCano
-ANalogues Search) method presented by Tierz, Loughlin and Calder (2019):
-[https://doi.org/10.1007/s00445-019-1336-3](https://doi.org/10.1007/s00445-019-1336-3).
+ANalogues Search) method presented by [Tierz, Loughlin and Calder (2019)](https://doi.org/10.1007/s00445-019-1336-3).
 
 The main goal of PyVOLCANS is to help alleviate data-scarcity issues in volcanology, and contribute to
 developments in a range of topics, including (but not limited to): quantitative volcanic
