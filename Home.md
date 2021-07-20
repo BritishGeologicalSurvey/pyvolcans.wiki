@@ -50,6 +50,12 @@ In the original VOLCANS paper, the analogy matrices were calculated in Matlab.
 Please note that these matrices are based on data contained in the Volcanoes
 of the World database (GVP) v. 4.6.7 (Tierz et al., 2019).
 
+The initial releases of PyVOLCANS make use these pre-calculated analogy
+matrices. This was the quickest way of making VOLCANS results available
+to users. In a future release, we aim to include a Python version of the
+code that calculates the analogies based on volcano characteristics,
+as this will make the method more transparent.
+
 Please also note that a few minor modifications have been implemented on some
 of the matrices, as a result of research developed since the original VOLCANS
 paper was published. These changes are the following:
@@ -69,12 +75,6 @@ is used for Quetrupillán. Please see [Simmons et al. (2020)](https://doi.org/10
 and Simmons (2020) [_The Quetrupillán Volcanic Complex, Chile:
 Holocene volcanism, magmatic plumbing system, and future hazards_, PhD Thesis,
 University of Edinburgh].
-
-The initial releases of PyVOLCANS make use these pre-calculated analogy
-matrices. This was the quickest way of making VOLCANS results available
-to users. In a future release, we aim to include a Python version of the
-code that calculates the analogies based on volcano characteristics,
-as this will make the method more transparent.
 
 Please stay updated on the new releases of PyVOLCANS and do not hesitate
 to contact us if you would like to know more about the VOLCANS method and/or
