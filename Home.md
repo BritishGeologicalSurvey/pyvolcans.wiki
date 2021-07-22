@@ -79,4 +79,8 @@ University of Edinburgh].
 
 Please stay updated on the new releases of PyVOLCANS and do not hesitate
 to contact us if you would like to know more about the VOLCANS method and/or
-have access to some of the original Matlab scripts. Many thanks.
+have access to some of the original Matlab scripts. Please also note that the
+datasets that support the creation of the analogy matrices were made fully open-access
+in 2019, as [Electronic Supplementary Material](https://link.springer.com/article/10.1007/s00445-019-1336-3#Sec25)
+in [Tierz et al. (2019)](https://doi.org/10.1007/s00445-019-1336-3). In the [methodology section](https://link.springer.com/article/10.1007/s00445-019-1336-3#Sec6) of the article, careful and thorough descriptions of how the analogy matrices
+are calculated can be found. Many thanks.
