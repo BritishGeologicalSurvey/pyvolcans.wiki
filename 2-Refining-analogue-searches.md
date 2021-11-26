@@ -41,12 +41,13 @@ Top 5 analogue volcanoes for Hekla, Iceland (372070):
 
 ### Verbose output
 
-Use the optional flag --verbose to print the weighting scheme on-screen, and also to obtain the single-criterion analogy values, in addition to the total analogy values that PyVOLCANS outputs by default:
+Use the optional flag `--verbose` to print the weighting scheme on-screen, and also to obtain the single-criterion analogy values, in addition to the total analogy values that PyVOLCANS outputs by default. From [PyVOLCANS v1.3.0](https://github.com/BritishGeologicalSurvey/pyvolcans/releases/tag/v1.3.0), the verbose mode also provides the _ID profile_ (i.e. summary of volcanological data available for VOLCANS calculations) for the specific volcano of interest, as nested dictionaries that follow a json file format:
 
 ```
 $ pyvolcans Hekla --verbose
 
 PyVOLCANS: Supplied weights: {'tectonic_setting': 0.2, 'geochemistry': 0.2, 'morphology': 0.2, 'eruption_size': 0.2, 'eruption_style': 0.2}
+
 Top 10 analogue volcanoes for Hekla, Iceland (372070):
               name       country  smithsonian_id  total_analogy  ATs        AG        AM       ASz       ASt
        Torfajokull       Iceland          372050       0.941676  0.2  0.188235  0.187584  0.180280  0.185577
@@ -59,7 +60,66 @@ Top 10 analogue volcanoes for Hekla, Iceland (372070):
        Fremrinamar       Iceland          373070       0.905074  0.2  0.188235  0.168421  0.169091  0.179327
            Ecuador       Ecuador          353011       0.901611  0.2  0.164706  0.194737  0.169091  0.173077
      Marion Island  South Africa          234070       0.892960  0.2  0.141176  0.200000  0.169091  0.182692
+
+ID profile for Hekla, Iceland (372070):
+{
+  "name": "Hekla",
+  "country": "Iceland",
+  "smithsonian_id": 372070,
+  "tectonic_setting": {
+    "0.0": "Rift Oceanic Crust"
+  },
+  "geochemistry": {
+    "Foidite": 0.0,
+    "Phonolite": 0.0,
+    "Trachyte": 0.0,
+    "Trachyandesite/Basaltic trachyandesite": 0.0,
+    "Phono-tephrite/Tephri-phonolite": 0.0,
+    "Tephrite/Basanite/Trachybasalt": 0.0,
+    "Basalt": 0.25,
+    "Andesite": 0.25,
+    "Dacite": 0.25,
+    "Rhyolite": 0.25
+  },
+  "morphology": 0.39473684210526316,
+  "eruption_size": {
+    "VEI leq 2": 0.26666666666666666,
+    "VEI 3": 0.35,
+    "VEI 4": 0.2833333333333333,
+    "VEI 5": 0.1,
+    "VEI 6": 0.0,
+    "VEI 7": 0.0,
+    "VEI 8": 0.0
+  },
+  "eruption_style": {
+    "Lava flow and/or fountaining": 0.8769230769230769,
+    "Ballistics and tephra": 0.6923076923076923,
+    "Phreatic and phreatomagmatic activity": 0.0,
+    "Water-sediment flows": 0.15384615384615385,
+    "Tsunamis": 0.015384615384615385,
+    "Pyroclastic density currents": 0.09230769230769231,
+    "Edifice collapse/destruction": 0.0,
+    "Caldera formation": 0.0
+  }
+}
 ```
+
+#### Using the verbose mode to save ID profiles
+
+From [PyVOLCANS v1.3.0](https://github.com/BritishGeologicalSurvey/pyvolcans/releases/tag/v1.3.0), the program can provide the _ID profile_ for either the target volcano selected by the user and/or for each of the top analogue volcanoes identified (whose number is set by the `--count` flag; default=10). As explained above, selecting the flag `--verbose` prints the _ID profile_ for the target volcano into the standard output. In order to save this _ID profile_ into a json-formatted file, users should use the option `--output_volcano_data` (or `-ovd`), as in the following example:
+
+```
+$ pyvolcans Hekla -v -ovd
+```
+
+which saves a file named `Hekla_IDprofile.json` into the current working directory. If users want to save the _ID profiles_ for the top analogue volcanoes as well, they can do so by choosing the option `--output_analogues_data` (or `-oad`):
+
+```
+$ pyvolcans Hekla -v -oad
+```
+
+which saves a file named `Hekla_top10analogues_Ts0200G0200M0200Sz0200St0200_IDprofiles.json` into the current working directory as well. **Please note** that the set of top analogue volcanoes is dependent on the weighting scheme selected by the user. Therefore, modifying that weighting scheme (e.g. ```$ pyvolcans Hekla -G 0.7 -M 0.3 -v -oad```) can lead to a different set of top analogue volcanoes, whose _ID profiles_ would then be saved into the corresponding json-formatted file when the `-oad` flag is chosen. This is the reason why the names of these files contain specifications as to what weighting scheme was used to generate the set of top analogue volcanoes (please see the [Home Wiki page](https://github.com/BritishGeologicalSurvey/pyvolcans/wiki#background) and/or [Tierz et al., 2019](https://doi.org/10.1007/s00445-019-1336-3) for more details on the generation of analogue volcanoes via VOLCANS/PyVOLCANS).
+
 
 ### Saving to CSV
 
