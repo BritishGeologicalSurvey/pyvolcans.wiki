@@ -41,7 +41,7 @@ Top 5 analogue volcanoes for Hekla, Iceland (372070):
 
 ### Verbose output
 
-Use the optional flag `--verbose` to print the weighting scheme on-screen, and also to obtain the single-criterion analogy values, in addition to the total analogy values that PyVOLCANS outputs by default. From [PyVOLCANS v1.3.0](https://github.com/BritishGeologicalSurvey/pyvolcans/releases/tag/v1.3.0), the verbose mode also provides the _ID profile_ (i.e. summary of volcanological data available for VOLCANS calculations) for the specific volcano of interest, as nested dictionaries that follow a json file format:
+Use the optional flag `--verbose` to print the weighting scheme on-screen, and also to obtain the single-criterion analogy values, in addition to the total-analogy values that PyVOLCANS outputs by default. From [PyVOLCANS v1.3.0](https://github.com/BritishGeologicalSurvey/pyvolcans/releases/tag/v1.3.0), the verbose mode also provides the _ID profile_ (i.e. summary of volcanological data available for VOLCANS calculations) for the specific volcano of interest, as nested dictionaries that follow a json file format:
 
 ```
 $ pyvolcans Hekla --verbose
