@@ -80,7 +80,7 @@ PLEASE USE either a set of volcano names or a set of volcano numbers to define y
 
 ### Plotting capabilities
 
-From release [v1.1.0](https://github.com/BritishGeologicalSurvey/pyvolcans/tree/v1.1.0) onwards, users can also visualise: (1) the single-criterion
+From [PyVOLCANS v1.1.0](https://github.com/BritishGeologicalSurvey/pyvolcans/tree/v1.1.0) onwards, users can also visualise: (1) the single-criterion
 and total (multi-criteria) analogy values between the target volcano and any _a priori_
 analogue volcano selected by the user, and (2) the percentage of _better analogues_
 (than each of the _a priori_ analogues) available in the whole GVP database, for the
