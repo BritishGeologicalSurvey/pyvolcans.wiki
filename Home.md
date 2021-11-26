@@ -46,41 +46,41 @@ more details on the VOLCANS method.
 
 ### Analogy matrices
 
-In the original VOLCANS paper, the analogy matrices were calculated in Matlab.
-Please note that these matrices are based on data contained in the [Volcanoes
-of the World database](https://volcano.si.edu/list_volcano_holocene.cfm) (GVP)
-v. 4.6.7 ([Tierz et al., 2019](https://doi.org/10.1007/s00445-019-1336-3)).
+In the original VOLCANS article, the analogy matrices were calculated in Matlab.
+Users can find the scripts that generated those matrices in the [`VOLCANS_matlab_scripts` folder](https://github.com/BritishGeologicalSurvey/pyvolcans/tree/main/pyvolcans/VOLCANS_matlab_scripts),
+inside the PyVOLCANS GitHub repository. Please carefully check the [`README_VOLCANS` file](https://github.com/BritishGeologicalSurvey/pyvolcans/blob/main/pyvolcans/VOLCANS_matlab_scripts/README_VOLCANS.md)
+while exploring the Matlab scripts and before using them. Many thanks.
 
-The initial releases of PyVOLCANS make use these pre-calculated analogy
-matrices. This was the quickest way of making VOLCANS results available
-to users. In a future release, we aim to include a Python version of the
-code that calculates the analogies based on volcano characteristics,
-as this will make the method more transparent.
+In the [`VOLCANS_csv_files` folder](https://github.com/BritishGeologicalSurvey/pyvolcans/tree/main/pyvolcans/VOLCANS_csv_files),
+users can find the source datasets that were used to run the VOLCANS scripts and compute
+the analogy matrices. Please check the [`README_NUMBERING` file](https://github.com/BritishGeologicalSurvey/pyvolcans/blob/main/pyvolcans/VOLCANS_csv_files/VOLCANS_code_numbers/README_NUMBERING.md)
+while exploring and/or using these source datasets. Many thanks.
+
+The initial releases of PyVOLCANS make use of pre-calculated analogy matrices.
+This represented the quickest way of making VOLCANS results available to users.
+In a future release, we aim to include a Python version of the code that calculates the
+analogies based on volcano characteristics, as this will make the method more open and widely usable.
 
 Please also note that a few minor modifications have been implemented on some
 of the matrices, as a result of research developed since the original VOLCANS
 paper was published. These changes are the following:
 
-- Sinabung, Indonesia (261080): (1) lava flows and lahars from the 2013–2018
+- **Sinabung, Indonesia (261080)**: (1) lava flows and lahars from the 2013–2018
 eruption are included; and (2) the 2013–2018 eruption is updated to VEI 4
 (GVP, 2013, database version 4.7.4). Please see [Tierz et al. (2019)](https://doi.org/10.1007/s00445-019-1336-3).
 
-- Alutu, Ethiopia (221270): rock type 'Dacite' is removed from the GVP profile
+- **Alutu, Ethiopia (221270)**: rock type 'Dacite' is removed from the GVP profile
 of Aluto volcano. Please see [Tierz et al. (2020)](https://doi.org/10.1029/2020GC009219).
 
-- Quetrupillán, Chile (357121): the following rock types are used instead of
+- **Quetrupillán, Chile (357121)**: the following rock types are used instead of
 those in the GVP 4.6.7 profile: Major (Trachyte), Minor (Basalt, Basaltic
 andesite, Rhyolite). A crater diameter of 1.37 km (equivalent to the value
 of summit width in [Grosse et al., 2014](https://doi.org/10.1007/s00445-013-0784-4))
 is used for Quetrupillán. Please see [Simmons et al. (2020)](https://doi.org/10.30909/vol.03.01.115137)
-and Simmons (2020) [_The Quetrupillán Volcanic Complex, Chile:
-Holocene volcanism, magmatic plumbing system, and future hazards_, PhD Thesis,
-University of Edinburgh].
+and [Simmons (2021)](https://doi.org/10.7488/era/1087).
 
 Please stay updated on the new releases of PyVOLCANS and do not hesitate
-to contact us if you would like to know more about the VOLCANS method and/or
-have access to some of the original Matlab scripts. Please also note that the
-datasets that support the creation of the analogy matrices were made fully open-access
-in 2019, as [Electronic Supplementary Material](https://link.springer.com/article/10.1007/s00445-019-1336-3#Sec25)
-in [Tierz et al. (2019)](https://doi.org/10.1007/s00445-019-1336-3). In the [methodology section](https://link.springer.com/article/10.1007/s00445-019-1336-3#Sec6) of the article, careful and thorough descriptions of how the analogy matrices
-are calculated can be found. Many thanks.
+to contact us if you would like to know more about the VOLCANS method.
+You can also check the [methodology section](https://link.springer.com/article/10.1007/s00445-019-1336-3#Sec6)
+of the VOLCANS article, where careful and thorough descriptions of how the analogy matrices are calculated can be found.
+Thank you very much.
