@@ -15,10 +15,13 @@ based on the VOLCANS (VOLCano ANalogues Search) method presented by [Tierz, Loug
 
 The main goal of PyVOLCANS is to help alleviate data-scarcity issues in volcanology, and contribute to
 developments in a range of topics, including (but not limited to): quantitative volcanic
-hazard assessment at local to global scales, investigation of magmatic and volcanic processes,
-and even teaching and scientific outreach. We hope that future users of PyVOLCANS will include
-any volcano scientist or enthusiast with an interest in exploring the similarities and differences
-between volcanic systems worldwide.
+hazard assessment at local to global scales; investigation of magmatic and volcanic processes;
+and even [teaching and scientific outreach](https://twitter.com/Xeno_lith/status/1384416032526266369?s=20).
+Please see [this presentation](https://youtu.be/iB1uiaxScek) for examples of the application of VOLCANS/PyVOLCANS
+to quantitative volcanic hazard at local to regional scales, within the [RiftVolc project](https://www.bgs.ac.uk/geology-projects/volcanoes/riftvolc/).
+
+We hope that future users of PyVOLCANS will include any volcano scientist or enthusiast with an interest in
+exploring the similarities and differences between volcanic systems worldwide.
 
 The VOLCANS method uses five volcanological criteria (tectonic setting, rock geochemistry,
 volcano morphology, eruption size and eruption style), and a structured combination of them,
